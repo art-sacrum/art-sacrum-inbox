@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art Sacrum Inbox - Dokumentacja</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5f7;
+    color: #253047;
+    margin: 0;
+    line-height: 1.7;
+}
+header {
+    background: #172033;
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+}
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px #0000000d;
+}
+h2 {
+    color: #253047;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+.tag {
+    display: inline-block;
+    background: #e8edf5;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin: 4px;
+}
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #667085;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>ART SACRUM | Inbox</h1>
+    <p>Centrum obsługi wiadomości marketplace</p>
+    <p>Dokumentacja aplikacji | v0.2.0</p>
+</header>
+
+<main>
+
+<h2>O aplikacji</h2>
+<p>
+Art Sacrum Inbox to wewnętrzna aplikacja
+desktopowa przeznaczona do obsługi komunikacji
+z klientami firmy Art Sacrum. Aplikacja jest
+rozwijana na własne potrzeby firmy i nie jest
+przeznaczona do dystrybucji komercyjnej.
+</p>
+
+<h2>Platformy sprzedażowe</h2>
+<span class="tag">Allegro</span>
+<span class="tag">Empik</span>
+<span class="tag">ERLI</span>
+
+<h2>Przeznaczenie aplikacji</h2>
+<ul>
+    <li>Odbieranie wiadomości od klientów.</li>
+    <li>Wysyłanie odpowiedzi na wiadomości.</li>
+    <li>Obsługa dyskusji i zgłoszeń klientów.</li>
+    <li>Porządkowanie historii korespondencji.</li>
+    <li>Powiadomienia o nowych wiadomościach.</li>
+</ul>
+
+<h2>Integracja z Allegro REST API</h2>
+<p>
+Planowana integracja wykorzystuje oficjalne
+Allegro REST API oraz autoryzację OAuth 2.0.
+Dostęp do konta wymaga zgody jego właściciela.
+</p>
+<p>Zakres planowanych uprawnień:</p>
+<ul>
+    <li>allegro:api:messaging</li>
+    <li>allegro:api:disputes</li>
+</ul>
+<p>
+Aplikacja nie jest przeznaczona do zarządzania
+cenami, ofertami, płatnościami ani finansami.
+</p>
+
+<h2>Bezpieczeństwo i prywatność</h2>
+<p>
+Aplikacja jest projektowana do działania
+lokalnego na komputerze z systemem Windows 11.
+Historia korespondencji będzie przechowywana
+w lokalnej bazie danych.
+</p>
+<p>
+Dane uwierzytelniające i tokeny dostępowe
+nie będą publikowane w repozytorium GitHub.
+Dane klientów nie będą publikowane na tej
+stronie internetowej.
+</p>
+
+<h2>Informacje techniczne</h2>
+<ul>
+    <li>System: Windows 11 Pro</li>
+    <li>Technologia: Python</li>
+    <li>Baza danych: SQLite</li>
+    <li>Autoryzacja: OAuth 2.0</li>
+    <li>Tryb pracy: lokalny</li>
+    <li>Status: aplikacja w trakcie rozwoju</li>
+</ul>
+
+<h2>Właściciel aplikacji</h2>
+<p>Art Sacrum, Polska</p>
+<p>
+<a href="https://github.com/art-sacrum/art-sacrum-inbox">
+Repozytorium dokumentacji
+</a>
+</p>
+
+</main>
+
+<footer>
+    &copy; 2026 Art Sacrum | Inbox
+    <br>
+    Wewnętrzna aplikacja firmowa.
+</footer>
+
+</body>
+</html>
